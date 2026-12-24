@@ -12,32 +12,33 @@
   ],
   "scripts": {
     "build": "tsc",
-    "lint": "eslint . --cache --fix --ext js,ts",
+    "lint": "eslint . --cache --fix",
     "test": "jest",
     "coverage": "jest --coverage"
   },
   "keywords": [],
   "devDependencies": {
-    "@types/eslint": "^8.44.2",
     "@types/jest": "^29.5.3",
     "@types/lodash": "^4.14.197",
     "@types/node": "^20.5.0",
-    "eslint": "^8.47.0",
+    "eslint": "^10.17.0",
     "husky": "^8.0.3",
     "jest": "^29.6.2",
     "lint-staged": "^13.0.3",
     "lodash": "^4.17.21",
     "ts-jest": "^29.1.1",
-    "typescript": "^5.1.6"
+    "typescript": "^5.9.3"
   },
   "peerDependencies": {
-    "@typescript-eslint/eslint-plugin": "6.4.0",
-    "@typescript-eslint/parser": "6.4.0",
-    "eslint": "^8.21.0",
-    "eslint-config-prettier": "9.0.0",
-    "eslint-plugin-import": "2.28.0",
-    "eslint-plugin-jest": "27.2.3",
-    "eslint-plugin-prettier": "5.0.0",
+    "@eslint/js": "10.0.1",
+    "@typescript-eslint/eslint-plugin": "8.77.0",
+    "@typescript-eslint/parser": "8.77.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "10.2.0",
+    "eslint-plugin-import-x": "4.20.4",
+    "eslint-plugin-jest": "29.18.3",
+    "eslint-plugin-prettier": "5.5.7",
+    "globals": "17.15.1",
     "prettier": "3.0.2"
   },
   "prettier": "./prettierrc.json",
@@ -50,5 +51,8 @@
     "*.{js,ts}": [
       "eslint --fix"
     ]
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
   }
 }
