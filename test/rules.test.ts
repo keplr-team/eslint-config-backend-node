@@ -22,7 +22,6 @@ describe('ESLint rules', () => {
 
       const rulesList = [
         ...builtinRules.keys(),
-        // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
         ...Object.keys(tsRules).map(r => `@typescript-eslint/${r}`),
         ...Object.keys(importRules).map(r => `import/${r}`),
         ...Object.keys(jestRules).map(r => `jest/${r}`),
