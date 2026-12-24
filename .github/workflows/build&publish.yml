@@ -18,9 +18,9 @@ jobs:
         uses: actions/checkout@v3
 
       - name: Install NodeJS
-        uses: actions/setup-node@v2
+        uses: actions/setup-node@v4
         with:
-          node-version: "16"
+          node-version: "24"
       
       - name: Install Deps
         run: npm ci
@@ -41,5 +41,10 @@ jobs:
             npm version prerelease --git-tag-version false --preid=${{ github.sha }}
           fi
 
-          npm publish
+          # Prereleases must not become the "latest" version
+          if [[ "$(jq -r .version package.json)" == *-* ]]; then
+            npm publish --tag next
+          else
+            npm publish
+          fi
     

@@ -13,17 +13,37 @@
 
 3. Remove the prettierrc
 
-4. Replace the .eslintrc file by :
+4. Replace the `.eslintrc` and `.eslintignore` files by an `eslint.config.js`:
 
-   ```json
-   {
-     "root": true,
-     "parserOptions": { "project": "./tsconfig.json" },
-     "extends": ["@keplr/eslint-config-backend-node"],
-     "rules": {},
-     "reportUnusedDisableDirectives": true
-   }
+   ```js
+   const keplrConfig = require('@keplr/eslint-config-backend-node');
+
+   module.exports = [
+     { ignores: ['eslint.config.js', 'build/', 'coverage/'] },
+     ...keplrConfig,
+     {
+       languageOptions: { parserOptions: { project: './tsconfig.json' } },
+       linterOptions: { reportUnusedDisableDirectives: 'error' },
+     },
+   ];
    ```
+
+## Migrate from v3 to v4
+
+v4 requires ESLint 10 and Node.js `^20.19`, `^22.13` or `>=24`. The rules are the same as in v3, except for the ones that no longer exist:
+
+| v3                                               | v4                                                                                              |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| `@typescript-eslint/ban-types`                   | `@typescript-eslint/no-empty-object-type`, `no-unsafe-function-type`, `no-wrapper-object-types` |
+| `@typescript-eslint/no-throw-literal`            | `@typescript-eslint/only-throw-error`                                                           |
+| `@typescript-eslint/no-var-requires`             | `@typescript-eslint/no-require-imports`                                                         |
+| `@typescript-eslint/lines-between-class-members` | `lines-between-class-members`                                                                   |
+| `@typescript-eslint/semi`                        | Prettier                                                                                        |
+
+1. Replace the config files as described above
+2. Remove `--ext` from the lint scripts if it lists only `.js` and `.ts`
+3. Rename the rules above in the `eslint-disable` comments
+4. Move the `import/*` settings to `import-x/*` (the rules keep the `import/` prefix)
 
 ## Fix the problems
 

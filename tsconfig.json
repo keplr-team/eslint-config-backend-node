@@ -2,8 +2,8 @@
   "compilerOptions": {
     "target": "es2019",
     "lib": ["esnext"],
-    "module": "commonjs",
-    "esModuleInterop": false,
+    "module": "node16",
+    "isolatedModules": true,
     "strict": true,
     "allowJs": true,
     "checkJs": true,
