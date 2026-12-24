@@ -1621,7 +1621,7 @@ exports[`ESLint rules should match defined rules for e2e.js: Applied rules 1`] =
     2,
     "functions",
     {
-      "blockScopedFunctions": "allow",
+      "blockScopedFunctions": "disallow",
     },
   ],
   "no-invalid-regexp": [
@@ -1691,7 +1691,7 @@ exports[`ESLint rules should match defined rules for e2e.js: Applied rules 1`] =
     2,
   ],
   "no-new-native-nonconstructor": [
-    0,
+    2,
   ],
   "no-new-require": [
     2,
@@ -4308,7 +4308,7 @@ exports[`ESLint rules should match defined rules for e2e.ts: Applied rules 1`] =
     2,
     "functions",
     {
-      "blockScopedFunctions": "allow",
+      "blockScopedFunctions": "disallow",
     },
   ],
   "no-invalid-regexp": [
@@ -6997,7 +6997,7 @@ exports[`ESLint rules should match defined rules for js: Applied rules 1`] = `
     2,
     "functions",
     {
-      "blockScopedFunctions": "allow",
+      "blockScopedFunctions": "disallow",
     },
   ],
   "no-invalid-regexp": [
@@ -7067,7 +7067,7 @@ exports[`ESLint rules should match defined rules for js: Applied rules 1`] = `
     2,
   ],
   "no-new-native-nonconstructor": [
-    0,
+    2,
   ],
   "no-new-require": [
     2,
@@ -9684,7 +9684,7 @@ exports[`ESLint rules should match defined rules for test.js: Applied rules 1`] 
     2,
     "functions",
     {
-      "blockScopedFunctions": "allow",
+      "blockScopedFunctions": "disallow",
     },
   ],
   "no-invalid-regexp": [
@@ -9754,7 +9754,7 @@ exports[`ESLint rules should match defined rules for test.js: Applied rules 1`] 
     2,
   ],
   "no-new-native-nonconstructor": [
-    0,
+    2,
   ],
   "no-new-require": [
     2,
@@ -12371,7 +12371,7 @@ exports[`ESLint rules should match defined rules for test.ts: Applied rules 1`] 
     2,
     "functions",
     {
-      "blockScopedFunctions": "allow",
+      "blockScopedFunctions": "disallow",
     },
   ],
   "no-invalid-regexp": [
@@ -15060,7 +15060,7 @@ exports[`ESLint rules should match defined rules for ts: Applied rules 1`] = `
     2,
     "functions",
     {
-      "blockScopedFunctions": "allow",
+      "blockScopedFunctions": "disallow",
     },
   ],
   "no-invalid-regexp": [

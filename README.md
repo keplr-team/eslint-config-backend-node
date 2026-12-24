@@ -19,7 +19,7 @@
    const keplrConfig = require('@keplr/eslint-config-backend-node');
 
    module.exports = [
-     { ignores: ['build/', 'coverage/'] },
+     { ignores: ['eslint.config.js', 'build/', 'coverage/'] },
      ...keplrConfig,
      {
        languageOptions: { parserOptions: { project: './tsconfig.json' } },
