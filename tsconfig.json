@@ -3,7 +3,6 @@
     "target": "es2019",
     "lib": ["esnext"],
     "module": "node16",
-    "esModuleInterop": false,
     "strict": true,
     "allowJs": true,
     "checkJs": true,

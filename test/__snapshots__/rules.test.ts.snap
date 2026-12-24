@@ -806,7 +806,7 @@ exports[`ESLint rules should match defined rules for e2e.js: Applied rules 1`] =
     0,
   ],
   "@typescript-eslint/no-require-imports": [
-    0,
+    2,
   ],
   "@typescript-eslint/no-shadow": [
     2,
@@ -6182,7 +6182,7 @@ exports[`ESLint rules should match defined rules for js: Applied rules 1`] = `
     0,
   ],
   "@typescript-eslint/no-require-imports": [
-    0,
+    2,
   ],
   "@typescript-eslint/no-shadow": [
     2,
@@ -8869,7 +8869,7 @@ exports[`ESLint rules should match defined rules for test.js: Applied rules 1`] 
     0,
   ],
   "@typescript-eslint/no-require-imports": [
-    0,
+    2,
   ],
   "@typescript-eslint/no-shadow": [
     2,
